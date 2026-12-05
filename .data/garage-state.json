@@ -1,0 +1,79 @@
+{
+  "reviews": [
+    {
+      "id": "rev-1",
+      "authorName": "Hendrik Gunawan",
+      "rating": 5,
+      "dateLabel": "2 minggu lalu",
+      "unitPurchased": "Sportster Iron 883",
+      "comment": "Tempat paling jujur kalau cari moge V-Twin bekas di Jakarta Barat. Semua riwayat servis dijelaskan terbuka, test ride di Sedayu Square juga nyaman. Unit langsung dikirim pakai towing sampai rumah di PIK dengan aman.",
+      "verifiedBuyer": true
+    },
+    {
+      "id": "rev-2",
+      "authorName": "Reza Darmawan",
+      "rating": 5,
+      "dateLabel": "1 bulan lalu",
+      "unitPurchased": "Dyna Low Rider 107",
+      "comment": "Kondisi motor sesuai foto dan deskripsi. Mekanik di Vtwin Garage sangat paham detail mesin V-Twin, tidak ada PR sama sekali saat dibawa pulang. Surat-surat BPKB dan faktur langsung dibantu cek keabsahannya.",
+      "verifiedBuyer": true
+    },
+    {
+      "id": "rev-3",
+      "authorName": "Andika Pratama",
+      "rating": 5,
+      "dateLabel": "2 bulan lalu",
+      "unitPurchased": "Forty-Eight 1200",
+      "comment": "Respon WhatsApp cepat dan sangat membantu konsultasi sebelum datang ke Ruko Blok H-6. Bisa tukar tambah unit dengan harga transparan. Rekomen banget untuk penghobi cruiser.",
+      "verifiedBuyer": true
+    },
+    {
+      "id": "rev-4",
+      "authorName": "Daniel Sutanto",
+      "rating": 4,
+      "dateLabel": "3 bulan lalu",
+      "unitPurchased": "Heritage Classic 1133",
+      "comment": "Showroom rapi dan unit pilihannya terkurasi. Proses negosiasi santai tanpa tekanan, pengiriman ke Bandung pakai towing tertutup tepat waktu.",
+      "verifiedBuyer": true
+    }
+  ],
+  "addedReviewsCount": 0,
+  "inquiries": [
+    {
+      "referenceCode": "VTG-2026-1040",
+      "customerName": "Bagas Prakoso",
+      "phone": "0812-8840-2190",
+      "serviceType": "Cek Unit & Test Ride",
+      "motorcycleId": "vtg-883-iron",
+      "motorcycleTitle": "Harley-Davidson Sportster Iron 883 Custom (2019)",
+      "preferredDate": "2026-12-05",
+      "notes": "Rencana datang Sabtu pukul 10.00 WIB dari Puri Indah.",
+      "createdAt": "2026-12-03T09:15:00.000Z",
+      "status": "Terkonfirmasi"
+    },
+    {
+      "referenceCode": "VTG-2026-1039",
+      "customerName": "Kevin Halim",
+      "phone": "0811-9022-7711",
+      "serviceType": "Konsultasi Pengiriman",
+      "motorcycleId": "vtg-1745-dyna",
+      "motorcycleTitle": "Harley-Davidson Dyna Low Rider Chrome 107 (2020)",
+      "preferredDate": "2026-12-06",
+      "notes": "Tanya estimasi towing tertutup ke Surabaya Barat.",
+      "createdAt": "2026-12-02T14:30:00.000Z",
+      "status": "Terkonfirmasi"
+    },
+    {
+      "referenceCode": "VTG-2026-1038",
+      "customerName": "Dimas Hartono",
+      "phone": "0818-7731-4500",
+      "serviceType": "Tukar Tambah Moge",
+      "motorcycleId": "vtg-1200-forty-eight",
+      "motorcycleTitle": "Harley-Davidson Forty-Eight 1200 Gunmetal Edition (2021)",
+      "preferredDate": "2026-12-01",
+      "notes": "Trade-in dari Kawasaki Vulcan S 2022 full paper.",
+      "createdAt": "2026-12-01T11:00:00.000Z",
+      "status": "Selesai"
+    }
+  ]
+}
