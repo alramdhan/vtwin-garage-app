@@ -1,4 +1,4 @@
-import { WORKSHOP_INSPECTION_IMAGE } from '../data/seedData';
+import WORKSHOP_INSPECTION_IMAGE from '/src/assets/images/garage_inspection_bay_1796391689857.jpg';
 import { SafeImage } from './SafeImage';
 
 const PILLARS = [

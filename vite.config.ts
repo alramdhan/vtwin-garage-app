@@ -28,6 +28,7 @@ export default defineConfig(() => {
         },
       },
     ],
+    base: "/vtwin-garage-app/",
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

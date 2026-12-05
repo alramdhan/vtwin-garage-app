@@ -1,7 +1,7 @@
 import { ArrowDownRight, MapPin, Phone, Star, Truck } from 'lucide-react';
 import type { BusinessProfile } from '../types/garage';
 import type { OpenStatusResult } from '../utils/garageLogic';
-import { SHOWROOM_HERO_IMAGE } from '../data/seedData';
+import SHOWROOM_HERO_IMAGE from '/src/assets/images/hero_vtwin_showroom_1796391687379.png';
 
 interface HeroSectionProps {
   profile: BusinessProfile;

@@ -1,8 +1,5 @@
 import type { BusinessProfile, Motorcycle, ReviewItem } from '../types/garage';
 
-export const SHOWROOM_HERO_IMAGE = '/src/assets/images/hero_vtwin_showroom_1796391687379.png';
-export const WORKSHOP_INSPECTION_IMAGE = '/src/assets/images/garage_inspection_bay_1796391689857.jpg';
-
 export const BUSINESS_PROFILE: BusinessProfile = {
   name: 'Vtwin Garage',
   category: 'Dealer Motor V-Twin & Moge Bekas Terpercaya',
@@ -45,7 +42,7 @@ export const SEED_MOTORCYCLES: Motorcycle[] = [
     transmission: '5-Speed Manual · Belt Drive',
     papers: 'Full Paper (BPKB & STNK Resmi Pajak Hidup)',
     status: 'Tersedia',
-    imageUrl: '/src/assets/images/bike_sportster_iron_1796391688344.jpg',
+    imageUrl: 'src/assets/images/bike_sportster_iron_1796391688344.jpg',
     highlights: [
       'Knalpot stainless dual slip-on suara V-Twin padat',
       'Jok solo kulit jahitan diamond custom',
@@ -70,7 +67,7 @@ export const SEED_MOTORCYCLES: Motorcycle[] = [
     transmission: '6-Speed Cruise Drive · Belt Drive',
     papers: 'Full Paper ATPM (BPKB, STNK, Faktur Lengkap)',
     status: 'Tersedia',
-    imageUrl: '/src/assets/images/bike_fatboy_chrome_1796391688117.jpg',
+    imageUrl: 'src/assets/images/bike_fatboy_chrome_1796391688117.jpg',
     highlights: [
       'Mesin Milwaukee-Eight 107 cu.in torsi instan',
       'Paket chrome orisinal pabrik terawat bebas oksidasi',
@@ -95,7 +92,7 @@ export const SEED_MOTORCYCLES: Motorcycle[] = [
     transmission: '5-Speed Manual · Belt Drive',
     papers: 'Full Paper (BPKB & STNK Jakarta Barat)',
     status: 'Tersedia',
-    imageUrl: '/src/assets/images/bike_rebel_dark_1796391689394.jpg',
+    imageUrl: 'src/assets/images/bike_rebel_dark_1796391689394.jpg',
     highlights: [
       'Blacked-out Evolution 1200cc V-Twin dengan filter udara Screamin Eagle',
       'Headlamp Daymaker LED & stang dragbar ergonomis',
@@ -120,7 +117,7 @@ export const SEED_MOTORCYCLES: Motorcycle[] = [
     transmission: '6-Speed Manual · Belt Drive',
     papers: 'Full Paper Resmi (BPKB & STNK Hidup)',
     status: 'Tersedia',
-    imageUrl: '/src/assets/images/bike_heritage_bronze_1796391689716.jpg',
+    imageUrl: 'src/assets/images/bike_heritage_bronze_1796391689716.jpg',
     highlights: [
       'Cat metallic bronze orisinal dengan pinstripe halus',
       'Velg jari-jari chrome klasik + ban Metzeler',
