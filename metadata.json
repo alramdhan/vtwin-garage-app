@@ -1,0 +1,6 @@
+{
+  "name": "Vtwin Garage — Dealer Motor V-Twin & Moge Bekas Jakarta Barat",
+  "description": "Profil resmi dan katalog unit Vtwin Garage, dealer motor besar dan V-Twin bekas terpercaya di Sedayu Square Blok H-6, Cengkareng Barat, Jakarta Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
